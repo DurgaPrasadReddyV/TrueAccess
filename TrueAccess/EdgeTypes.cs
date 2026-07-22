@@ -19,4 +19,8 @@ public static class EdgeTypes
     public const string NetworkRouteTo = "NETWORK_ROUTE_TO";
     public const string BadgeAccessTo = "BADGE_ACCESS_TO";
     public const string ConnectedTo = "CONNECTED_TO";
+    public const string Contains = "CONTAINS";
+    public const string Hosts = "HOSTS";
+    public const string Views = "VIEWS";
+    public const string MapsTo = "MAPS_TO";
 }

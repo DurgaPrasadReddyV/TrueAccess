@@ -27,4 +27,8 @@ public static class ResourceTypes
     public const string CiCdPipeline = "CiCdPipeline";
     public const string NetworkSegment = "NetworkSegment";
     public const string StreamProcessor = "StreamProcessor";
+    public const string Organization = "Organization";
+    public const string SqlServerInstance = "SqlServerInstance";
+    public const string Product = "Product";
+    public const string SecurityGroup = "SecurityGroup";
 }
