@@ -23,4 +23,13 @@ public static class EdgeTypes
     public const string Hosts = "HOSTS";
     public const string Views = "VIEWS";
     public const string MapsTo = "MAPS_TO";
+
+    /// <summary>A microservice exposes a specific API route as a first-class, individually-authorizable resource.</summary>
+    public const string Exposes = "EXPOSES";
+
+    /// <summary>A customer/principal placed an order (distinct from Owns, which is closer to asset custody).</summary>
+    public const string Placed = "PLACED";
+
+    /// <summary>One data store replicates into another (e.g. an OLTP database feeding a reporting read replica).</summary>
+    public const string ReplicatesTo = "REPLICATES_TO";
 }

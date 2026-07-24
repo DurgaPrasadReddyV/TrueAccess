@@ -31,4 +31,22 @@ public static class ResourceTypes
     public const string SqlServerInstance = "SqlServerInstance";
     public const string Product = "Product";
     public const string SecurityGroup = "SecurityGroup";
+
+    // --- SQL security layer (server logins, database-scoped roles) ---
+    public const string SqlLogin = "SqlLogin";
+    public const string SqlRole = "SqlRole";
+
+    // --- API surface (fine-grained routes exposed by a microservice) ---
+    public const string Endpoint = "Endpoint";
+
+    // --- Basket/session tier ---
+    public const string Cache = "Cache";
+    public const string Session = "Session";
+
+    // --- Order content ---
+    public const string Order = "Order";
+
+    // --- Physical access ---
+    public const string Facility = "Facility";
+    public const string BadgeCredential = "BadgeCredential";
 }
